@@ -1,0 +1,297 @@
+{
+  "structure": {
+    "tabStructure": {
+      "<b>Home</b>": {
+        "tabboxes": {
+          "Right": [],
+          "Left": [],
+          "Unknown": []
+        },
+        "elementCount": 0,
+        "isKeyTab": false,
+        "subTabs": [],
+        "groupboxes": {
+          "Right": ["Activity"],
+          "Left": ["Greetings", "Information"],
+          "Unknown": []
+        }
+      },
+      "<b>Player</b>": {
+        "tabboxes": {
+          "Right": [],
+          "Left": [],
+          "Unknown": []
+        },
+        "elementCount": 0,
+        "isKeyTab": false,
+        "subTabs": [],
+        "groupboxes": {
+          "Right": ["Players", "Teleport"],
+          "Left": ["Values", "Character"],
+          "Unknown": []
+        }
+      },
+      "<b>Combat</b>": {
+        "tabboxes": {
+          "Right": [],
+          "Left": [],
+          "Unknown": []
+        },
+        "elementCount": 0,
+        "isKeyTab": false,
+        "subTabs": [],
+        "groupboxes": {
+          "Right": ["Server Lag", "Shutdown"],
+          "Left": ["Grabs", "Line", "PvP"],
+          "Unknown": []
+        }
+      },
+      "<b>Defense</b>": {
+        "tabboxes": {
+          "Right": [],
+          "Left": [],
+          "Unknown": []
+        },
+        "elementCount": 0,
+        "isKeyTab": false,
+        "subTabs": [],
+        "groupboxes": {
+          "Right": ["Config"],
+          "Left": ["Antis"],
+          "Unknown": []
+        }
+      },
+      "<b>Target</b>": {
+        "tabboxes": {
+          "Right": [],
+          "Left": [],
+          "Unknown": []
+        },
+        "elementCount": 0,
+        "isKeyTab": false,
+        "subTabs": [],
+        "groupboxes": {
+          "Right": ["Methods"],
+          "Left": ["Target", "Apply"],
+          "Unknown": []
+        }
+      },
+      "<b>Morph</b>": {
+        "tabboxes": {
+          "Right": [],
+          "Left": [],
+          "Unknown": []
+        },
+        "elementCount": 0,
+        "isKeyTab": false,
+        "subTabs": [],
+        "groupboxes": {
+          "Right": ["Figure", "Bot"],
+          "Left": ["Morphs", "Control"],
+          "Unknown": []
+        }
+      },
+      "<b>Visual</b>": {
+        "tabboxes": {
+          "Right": [],
+          "Left": [],
+          "Unknown": []
+        },
+        "elementCount": 0,
+        "isKeyTab": false,
+        "subTabs": [],
+        "groupboxes": {
+          "Right": ["Camera", "Graphics"],
+          "Left": ["ESP", "Character"],
+          "Unknown": []
+        }
+      },
+      "<b>Misc</b>": {
+        "tabboxes": {
+          "Right": [],
+          "Left": [],
+          "Unknown": []
+        },
+        "elementCount": 0,
+        "isKeyTab": false,
+        "subTabs": [],
+        "groupboxes": {
+          "Right": ["Keybinds"],
+          "Left": ["Settings", "Credits"],
+          "Unknown": []
+        }
+      }
+    }
+  },
+  "elements": {
+    "PM_AntiLag": {
+      "visible": true,
+      "type": "Toggle",
+      "disabled": false,
+      "value": false,
+      "text": "Anti Lag",
+      "index": "PM_AntiLag",
+      "properties": {
+        "risky": false,
+        "addons": [],
+        "variant": "Checkbox"
+      }
+    },
+    "PM_AutoRejoin": {
+      "visible": true,
+      "type": "Toggle",
+      "disabled": false,
+      "value": false,
+      "text": "Auto Rejoin",
+      "index": "PM_AutoRejoin",
+      "properties": {
+        "risky": false,
+        "addons": [],
+        "variant": "Checkbox"
+      }
+    },
+    "PM_AntiAFK": {
+      "visible": true,
+      "type": "Toggle",
+      "disabled": false,
+      "value": false,
+      "text": "Anti AFK",
+      "index": "PM_AntiAFK",
+      "properties": {
+        "risky": false,
+        "addons": [],
+        "variant": "Checkbox"
+      }
+    },
+    "PM_FpsBoost": {
+      "visible": true,
+      "type": "Toggle",
+      "disabled": false,
+      "value": false,
+      "text": "Fps Boost",
+      "index": "PM_FpsBoost",
+      "properties": {
+        "risky": false,
+        "addons": [],
+        "variant": "Checkbox"
+      }
+    },
+    "PM_Streamer": {
+      "visible": true,
+      "type": "Toggle",
+      "disabled": false,
+      "value": false,
+      "text": "Streamer Mode",
+      "index": "PM_Streamer",
+      "properties": {
+        "risky": false,
+        "addons": [],
+        "variant": "Checkbox"
+      }
+    },
+    "SL_LineLag": {
+      "visible": true,
+      "type": "Toggle",
+      "disabled": false,
+      "value": false,
+      "text": "Line-Lag Server",
+      "index": "SL_LineLag",
+      "properties": {
+        "risky": false,
+        "addons": [],
+        "variant": "Checkbox"
+      }
+    },
+    "SL_CrazyLine": {
+      "visible": true,
+      "type": "Toggle",
+      "disabled": false,
+      "value": false,
+      "text": "Crazy Line",
+      "index": "SL_CrazyLine",
+      "tooltip": "Spamma linhas em todos do servidor (você não vê)",
+      "properties": {
+        "risky": false,
+        "addons": [],
+        "variant": "Checkbox"
+      }
+    },
+    "SL_PacketLag": {
+      "visible": true,
+      "type": "Toggle",
+      "disabled": false,
+      "value": false,
+      "text": "Packet-Lag",
+      "index": "SL_PacketLag",
+      "properties": {
+        "risky": false,
+        "addons": [],
+        "variant": "Checkbox"
+      }
+    },
+    "PM_WalkOn": {
+      "visible": true,
+      "type": "Toggle",
+      "disabled": false,
+      "value": false,
+      "text": "Walkspeed",
+      "index": "PM_WalkOn",
+      "properties": {
+        "risky": false,
+        "addons": [],
+        "variant": "Checkbox"
+      }
+    },
+    "PM_Fly": {
+      "visible": true,
+      "type": "Toggle",
+      "disabled": false,
+      "value": false,
+      "text": "Fly",
+      "index": "PM_Fly",
+      "properties": {
+        "risky": false,
+        "addons": [],
+        "variant": "Checkbox"
+      }
+    }
+  },
+  "metadata": {
+    "dpiScale": 1,
+    "notifySide": "Right",
+    "window": {
+      "sidebarCompacted": true
+    },
+    "globalSearch": false,
+    "minSize": {
+      "y": 360,
+      "x": 256
+    },
+    "unloaded": false,
+    "cornerRadius": 6,
+    "toggled": true,
+    "searchText": "",
+    "scheme": {
+      "mainColor": "131518",
+      "redColor": "ce6e6e",
+      "fontColor": "e0e4ea",
+      "darkColor": "000000",
+      "backgroundImage": "nil",
+      "font": "Font { Family = rbxasset://fonts/families/Montserrat.json, Weight = Regular, Style = Normal }",
+      "accentColor": "dedede",
+      "outlineColor": "252a31",
+      "whiteColor": "ffffff",
+      "backgroundColor": "0d0f12",
+      "destructiveColor": "dc2626"
+    },
+    "searching": false,
+    "isMobile": false,
+    "isLightTheme": false,
+    "cantDragForced": false,
+    "notifyOnError": false,
+    "showCustomCursor": true,
+    "activeTab": "<b>Home</b>",
+    "forceCheckbox": true,
+    "showToggleFrameInKeybinds": true
+  }
+}
